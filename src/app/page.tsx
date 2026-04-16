@@ -1,7 +1,9 @@
+import { TransactionResume } from "@/components/TransactionResume";
+
 export default function Home() {
   return (
-    <div>
-      <h1>Bem-vindo</h1>
-    </div>
+    <main className="mx-auto w-full max-w-6xl px-4 py-8 sm:px-6">
+      <TransactionResume />
+    </main>
   );
 }
